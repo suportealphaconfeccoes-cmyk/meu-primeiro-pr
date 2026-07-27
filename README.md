@@ -12,3 +12,7 @@ criar um branch, fazer uma alteração, e abrir um Pull Request.
 1. Faça um fork ou crie um branch a partir de `main`.
 2. Faça sua alteração.
 3. Abra um Pull Request descrevendo a mudança.
+
+## Licença
+
+Este projeto está licenciado sob a licença MIT.
